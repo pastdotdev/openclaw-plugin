@@ -1,7 +1,7 @@
 {
   "name": "@pastdotdev/openclaw",
-  "version": "0.1.0",
-  "description": "past.dev memory for OpenClaw: recall before each turn, conversations kept in past.dev.",
+  "version": "0.1.1",
+  "description": "past.dev memory for OpenClaw: recall before each turn, conversations kept in past.dev. past.dev is a long-term memory API for AI agents.",
   "homepage": "https://past.dev",
   "license": "MIT",
   "type": "module",
